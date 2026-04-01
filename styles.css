@@ -8,9 +8,11 @@
     align-items: center;
     background-color: #313131;
     overflow: hidden;
+    display: flex;
 }
 
 #rive-canvas1{
+    object-fit: contain;
     height: 100%;
     width: 100%;
     pointer-events: none;

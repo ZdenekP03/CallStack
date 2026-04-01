@@ -12,7 +12,7 @@ const r = new rive.Rive({
     artboard: "Artboard", // Optional. If not supplied the default is selected
     stateMachines: "State Machine 1",
     onLoad: () => {
-        r.resizeDrawingSurfaceToCanvas();
+        //r.resizeDrawingSurfaceToCanvas();
 
         const inputs = r.stateMachineInputs('State Machine 1');
         const step = inputs.find(i => i.name === 'step');
@@ -33,8 +33,8 @@ const r = new rive.Rive({
     }
 });
 
-
+/*
 window.addEventListener('resize', ()=>{
         r.resizeDrawingSurfaceToCanvas();
     })
-
+*/
